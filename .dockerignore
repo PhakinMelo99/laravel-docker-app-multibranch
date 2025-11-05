@@ -1,0 +1,74 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Docker
+Dockerfile
+docker-compose*.yml
+.dockerignore
+docker/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Laravel
+/vendor
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*
+bootstrap/cache/*
+
+# Testing
+.phpunit.result.cache
+.phpunit.cache
+/tests/
+
+# Build artifacts
+/public/build
+/public/css
+/public/js
+/public/mix-manifest.json
+
+# Documentation
+README.md
+*.md
+docs/
+
+# CI/CD
+Jenkinsfile
+.github/
+.gitlab-ci.yml
+azure-pipelines.yml
+
+# OS
+Thumbs.db
+.DS_Store
+*.bak
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Other
+.editorconfig
+.styleci.yml
+phpunit.xml
